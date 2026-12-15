@@ -1,0 +1,26 @@
+{
+  "id": "/lp-q7m4k26/",
+  "name": "人生财务预测",
+  "short_name": "人生财务",
+  "description": "家庭收支、借款和退休预测",
+  "lang": "zh-CN",
+  "start_url": "/lp-q7m4k26/index.html",
+  "scope": "/lp-q7m4k26/",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#f4f7fc",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
